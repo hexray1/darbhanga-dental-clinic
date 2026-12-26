@@ -1,0 +1,189 @@
+{
+ "slug": "darbhanga-dental-clinic",
+ "name": "Darbhanga Dental Clinic",
+ "short_name": "Darbhanga Dental",
+ "brand_mark": "D",
+ "tagline": "Dental Clinic · Laheriasarai, Darbhanga",
+ "city": "Darbhanga",
+ "area": "Benta, Laheriasarai",
+ "state": "Bihar",
+ "pincode": "846001",
+ "address": "Infront of Vikky Complex, Hospital Road, Benta, Laheriasarai, Darbhanga, Bihar 846001",
+ "landmark": "In front of Vikky Complex, Hospital Road, Benta",
+ "phone_display": "094314 03206",
+ "phone_tel": "+919431403206",
+ "whatsapp": null,
+ "email": null,
+ "rating": 5.0,
+ "review_count": 853,
+ "five_star_count": null,
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=Darbhanga+Dental+Clinic+Hospital+Road+Benta+Laheriasarai",
+ "maps_embed": null,
+ "site_url": "https://darbhanga-dental-clinic.vercel.app",
+ "hours": [
+  {
+   "days": "Monday – Saturday",
+   "time": "9:00 AM – 7:00 PM"
+  },
+  {
+   "days": "Sunday",
+   "time": "10:00 AM – 2:00 PM"
+  }
+ ],
+ "hours_summary": "Mon–Sat 9 AM–7 PM · Sun 10 AM–2 PM",
+ "open_hours": {
+  "0": [
+   [
+    10,
+    14
+   ]
+  ],
+  "1": [
+   [
+    9,
+    19
+   ]
+  ],
+  "2": [
+   [
+    9,
+    19
+   ]
+  ],
+  "3": [
+   [
+    9,
+    19
+   ]
+  ],
+  "4": [
+   [
+    9,
+    19
+   ]
+  ],
+  "5": [
+   [
+    9,
+    19
+   ]
+  ],
+  "6": [
+   [
+    9,
+    19
+   ]
+  ]
+ },
+ "doctor": {
+  "name": "Dr. Bhawesh Bharti",
+  "role": "Dentist",
+  "qualifications": null,
+  "bio": [
+   "Dr. Bhawesh Bharti has practised dentistry in Darbhanga for over fifteen years, building Darbhanga Dental Clinic on Hospital Road, Benta into one of the most-rated dental practices in the district.",
+   "Patients from Laheriasarai and across Darbhanga come for root canal treatment, oral and maxillofacial care, and straightforward, honest advice — explained in Hindi, in plain words, before any treatment begins."
+  ],
+  "focus": [
+   "Root Canal Treatment",
+   "Oral & Maxillofacial Care",
+   "General & Family Dentistry"
+  ]
+ },
+ "languages": [
+  "Hindi",
+  "English"
+ ],
+ "services_listed": [
+  "root-canal",
+  "oral-surgery"
+ ],
+ "facilities": [],
+ "consult_fee": null,
+ "accent": {
+  "accent": "#b02a37",
+  "accent_d": "#8c1f2b",
+  "accent_soft": "#f9e7e9",
+  "ink": "#2b0d11",
+  "ink_2": "#3f161c",
+  "glow": "rgba(176,42,55,.22)"
+ },
+ "images": {
+  "hero": "3845736.jpg",
+  "about": "3845125.jpg",
+  "doctor": "4269362.jpg",
+  "gallery": [
+   "3845736.jpg",
+   "4269362.jpg",
+   "3845548.jpg",
+   "6627574.jpg",
+   "3845806.jpg",
+   "6809634.jpg",
+   "4269693.jpg",
+   "6502306.jpg"
+  ]
+ },
+ "copy": {
+  "hero_lines": [
+   "Darbhanga's trusted dental clinic",
+   "on *Hospital Road, Benta*"
+  ],
+  "hero_sub": "Darbhanga Dental Clinic, in front of Vikky Complex, Laheriasarai — rated 5.0 from 853 ratings, with 15 years of care behind it. Hindi mein samjhaya, bina jaldi, bina dabav.",
+  "why_intro": "Fifteen years on Hospital Road and a 5.0 rating from 853 patients — Darbhanga has already decided. Here is what that trust is built on.",
+  "why_points": [
+   [
+    "5.0 from 853 ratings",
+    "Among the highest-rated dental clinics in Darbhanga district on Justdial — earned patient by patient over 15 years."
+   ],
+   [
+    "15 years in healthcare",
+    "Dr. Bhawesh Bharti has treated Laheriasarai families for a decade and a half; children who came for check-ups now bring their own."
+   ],
+   [
+    "Hindi-first consultations",
+    "Your problem, your options and your cost — explained in Hindi, in simple words, before treatment starts."
+   ],
+   [
+    "Open Sunday morning too",
+    "Monday–Saturday 9 AM–7 PM, Sunday 10 AM–2 PM. A weekend toothache does not have to wait till Monday."
+   ]
+  ],
+  "about_intro": "Darbhanga Dental Clinic stands in front of Vikky Complex on Hospital Road, Benta, Laheriasarai — the address Darbhanga has trusted for dental care for 15 years.",
+  "about_paras": [
+   "In a city where most dental decisions still travel by word of mouth, Darbhanga Dental Clinic's reputation was built the slow way: one honest treatment at a time. Dr. Bhawesh Bharti's clinic on Hospital Road now carries a 5.0 rating across 853 Justdial ratings.",
+   "The clinic is listed for root canal treatment and oral & maxillofacial care alongside everyday family dentistry — fillings, cleaning, crowns and extractions assessed case by case. What patients consistently value is the explanation: what is wrong, what the options are, and what each will cost, all in Hindi.",
+   "Open six full days plus Sunday morning, the clinic fits around work, school and travel from surrounding areas of Darbhanga district. Call 094314 03206 to book your visit."
+  ],
+  "doctor_intro": "Dr. Bhawesh Bharti — 15 years of dentistry in Darbhanga, and a waiting room full of families who would not go anywhere else.",
+  "journey_intro": "Pehli call se final visit tak — treatment ka safar yahan aise chalta hai.",
+  "reviews_intro": "853 ratings, 5.0 average on Justdial. That number is Darbhanga talking.",
+  "location_note": "In front of Vikky Complex, Hospital Road, Benta, Laheriasarai — one of the easiest dental addresses to find in Darbhanga. Tap Directions for the exact pin.",
+  "footer_about": "Darbhanga Dental Clinic — Hospital Road, Benta, Laheriasarai. Dr. Bhawesh Bharti. Rated 5.0 from 853 ratings. Open Sunday morning.",
+  "cta_title": "Daant mein dard hai?",
+  "cta_sub": "Call 094314 03206 — Mon–Sat 9 AM–7 PM, Sunday 10 AM–2 PM. Hindi mein baat hogi.",
+  "seo_title": "Darbhanga Dental Clinic, Laheriasarai — Dr. Bhawesh Bharti | 5.0★ (853 ratings)",
+  "seo_desc": "Darbhanga Dental Clinic, in front of Vikky Complex, Hospital Road, Benta, Laheriasarai. Dr. Bhawesh Bharti, 15 years. Root canal & family dentistry. Rated 5.0/853. Call 094314 03206."
+ },
+ "reviews": [],
+ "faqs": [
+  [
+   "Clinic kahan hai?",
+   "Vikky Complex ke saamne, Hospital Road, Benta, Laheriasarai, Darbhanga 846001. Directions ke liye upar wala button dabayein, ya call karein 094314 03206."
+  ],
+  [
+   "Sunday ko clinic khula hai?",
+   "Haan — Sunday subah 10 baje se dopahar 2 baje tak. Monday se Saturday 9 AM–7 PM."
+  ],
+  [
+   "Consultation fee kitni hai?",
+   "Fee case ke hisaab se confirm hoti hai — call par pooch lein, hum sahi jaankari denge. Treatment ka kharcha diagnosis ke baad pehle samjhaya jata hai."
+  ],
+  [
+   "Kya yahan root canal hota hai?",
+   "Haan, clinic root canal treatment aur oral & maxillofacial care ke liye listed hai. Aapke case ki suitability jaanch ke baad batayi jayegi."
+  ],
+  [
+   "Appointment kaise lein?",
+   "094314 03206 par call karke samay le lein, taaki aapko intezaar na karna pade."
+  ]
+ ]
+}
